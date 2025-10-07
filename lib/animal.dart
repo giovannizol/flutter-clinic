@@ -6,6 +6,7 @@ class Animal {
     required this.name,
     required this.birthDate,
     required this.lastVisitAt,
+    required this.deathDate,
     required this.owner,
     required this.clinic,
   });
@@ -13,6 +14,7 @@ class Animal {
   String name;
   DateTime birthDate;
   DateTime lastVisitAt;
+  DateTime? deathDate;
   Person owner;
   Clinic clinic;
 }
